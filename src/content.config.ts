@@ -111,6 +111,7 @@ const shelf = defineCollection({
       // parachute : un parachutiste descend en se balançant et atterrit sur la couverture.
       // bat-signal : la nuit tombe sous la pluie et un signal de chauve-souris s'allume dans le ciel.
       // ufo : une soucoupe volante arrive et aspire la couverture dans son rayon, puis la relâche.
+      // free-fall : le sol se dérobe, la couverture brandit une pancarte, puis tombe et remonte cabossée.
       effect: z
         .enum([
           'papercut',
@@ -135,6 +136,7 @@ const shelf = defineCollection({
           'parachute',
           'bat-signal',
           'ufo',
+          'free-fall',
         ])
         .optional(),
     })

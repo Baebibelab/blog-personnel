@@ -1,0 +1,9 @@
+type: film
+title: Coyote vs. Acme
+creator: Dave Green
+year: 2026
+finished: 2026-11-30
+rating: 4.5
+review: Believe, croire en vos rêves
+cover: ./covers/coyote-vs-acme.jpg
+effect: free-fall
