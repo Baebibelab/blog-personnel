@@ -1,0 +1,8 @@
+type: film
+title: Primetime
+creator: Lance Oppenheim
+year: 2026
+finished: 2026-12-06
+rating: 4.5
+review: Un film sérieux sur un sujet très sérieux et une ambiance tellement oppressante...
+cover: ./covers/primetime.jpg
