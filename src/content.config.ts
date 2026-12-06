@@ -112,6 +112,8 @@ const shelf = defineCollection({
       // bat-signal : la nuit tombe sous la pluie et un signal de chauve-souris s'allume dans le ciel.
       // ufo : une soucoupe volante arrive et aspire la couverture dans son rayon, puis la relâche.
       // free-fall : le sol se dérobe, la couverture brandit une pancarte, puis tombe et remonte cabossée.
+      // hidden-camera : la couverture devient le retour d'une caméra cachée (trame, voyant REC) et zoome lentement.
+      // neon : une enseigne au néon rose et turquoise s'allume en grésillant autour de la couverture.
       effect: z
         .enum([
           'papercut',
@@ -137,6 +139,8 @@ const shelf = defineCollection({
           'bat-signal',
           'ufo',
           'free-fall',
+          'hidden-camera',
+          'neon',
         ])
         .optional(),
     })
